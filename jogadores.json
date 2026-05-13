@@ -1,0 +1,22 @@
+[
+    {
+        "nome": "andré",
+        "idade": 50,
+        "pontuacao": 100
+    },
+    {
+        "nome": "João",
+        "idade": 41,
+        "pontuacao": 50
+    },
+    {
+        "nome": "Teste",
+        "idade": 12,
+        "pontuacao": 20
+    },
+    {
+        "nome": "Maria",
+        "idade": 22,
+        "pontuacao": 90
+    }
+]

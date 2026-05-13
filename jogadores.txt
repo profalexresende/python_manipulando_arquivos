@@ -1,0 +1,6 @@
+alex - 10
+eduardo - 20
+isabella - 30
+alex - 10
+teste - 50
+testando... - 100
