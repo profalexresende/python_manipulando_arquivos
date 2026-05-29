@@ -61,7 +61,7 @@ def ver_ranking():
         print(f"{posicao} - {jogador['nome']} - {jogador['pontuacao']}")
         posicao += 1
 
-#INSERIR ESTA FUNÇÃO NA AULA 12
+#INSERIR ESTA FUNÇÃO NA AULA 11
 def gerar_relatorio():
     jogadores = carregar_dados()
 
